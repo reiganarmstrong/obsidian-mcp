@@ -1,0 +1,5 @@
+*
+!pyproject.toml
+!uv.lock
+!vault.py
+!server.py
